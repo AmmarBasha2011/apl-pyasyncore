@@ -1,20 +1,20 @@
 {
-  "name": "pyasyncore",
-  "package": "pyasyncore",
-  "version": "1.0.0",
-  "title": "مكتبة pyasyncore — مكتبة asyncore للغة APL للغة APL",
-  "description": "مكتبة asyncore للغة APL. كلمات عربية للغة APL تلف حزمة asyncore.",
-  "entry": "pyasyncore_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyasyncore"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyasyncore"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyasyncore"
+ "name": "pyasyncore",
+ "package": "pyasyncore",
+ "version": "1.0.0",
+ "title": "مكتبة pyasyncore للغة APL",
+ "description": "مكتبة asyncore للغة APL. كلمات عربية للغة APL تلف حزمة asyncore.",
+ "entry": "pyasyncore_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyasyncore"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyasyncore"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyasyncore"
 }
